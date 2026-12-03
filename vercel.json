@@ -1,8 +1,0 @@
-{
-  "$schema": "https://openapi.vercel.sh/vercel.json",
-  "buildCommand": "npm install --prefix limd-react && npm run build --prefix limd-react",
-  "outputDirectory": "limd-react/dist",
-  "framework": "vite",
-  "installCommand": "npm install --prefix limd-react",
-  "rewrites": [{ "source": "/(.*)", "destination": "/" }]
-}
